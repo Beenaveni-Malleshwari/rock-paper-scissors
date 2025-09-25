@@ -1,0 +1,204 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Roboto', sans-serif;
+}
+
+body {
+  background-color: #223a5f;
+  color: #ffffff;
+}
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  min-height: 100vh;
+  position: relative;
+}
+
+/* Header with white border */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: 500px;
+  margin-bottom: 30px;
+  padding: 15px 20px;
+  border: 2px solid #ffffff;
+  border-radius: 12px;
+}
+
+.title {
+  font-size: 28px;
+}
+
+/* Score box inside header */
+.score-container {
+  background-color: #ffffff;
+  color: #223a5f;
+  padding: 10px 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.score-value {
+  font-size: 24px;
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+/* Choices (reverse triangle layout) */
+.choices-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.top-choice {
+  margin-bottom: 10px;
+}
+
+.bottom-choices {
+  display: flex;
+  gap: 50px;
+  justify-content: center;
+}
+
+.choice-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.choice-button {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.choice-img {
+  width: 100px;
+  height: 100px;
+}
+
+.choice-text {
+  margin-top: 8px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+/* Result view */
+.result-view {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.result-choices {
+  display: flex;
+  gap: 50px;
+  justify-content: center;
+  align-items: center;
+}
+
+.choice-result p {
+  text-align: center;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.result-message {
+  font-size: 28px;
+}
+
+.play-again-btn {
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  background-color: #ffffff;
+  color: #223a5f;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Rules button bottom right */
+.rules-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 80px;
+  height: 40px;
+  border-radius: 8px;
+  border: none;
+  background-color: #ffffff;
+  color: #223a5f;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Rules popup */
+.rules-popup {
+  position: relative;
+  text-align: center;
+  padding: 20px;
+}
+
+.rules-img {
+  width: 300px;
+}
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #223a5f;
+}
+
+/* Responsive */
+@media screen and (max-width: 576px) {
+  .choice-img {
+    width: 70px;
+    height: 70px;
+  }
+  .bottom-choices {
+    gap: 20px;
+  }
+  .rules-img {
+    width: 250px;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .choice-img {
+    width: 120px;
+    height: 120px;
+  }
+  .bottom-choices {
+    gap: 40px;
+  }
+  .rules-img {
+    width: 350px;
+  }
+}
+
+@media screen and (min-width: 992px) {
+  .choice-img {
+    width: 150px;
+    height: 150px;
+  }
+  .bottom-choices {
+    gap: 60px;
+  }
+  .rules-img {
+    width: 400px;
+  }
+}
